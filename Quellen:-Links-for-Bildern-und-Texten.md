@@ -23,6 +23,8 @@ Quellen: Links for Bildern und Texten:
 
 * https://i.ytimg.com/vi/O1EAeNdTFHU/maxresdefault.jpg
 
+* https://www.gannett-cdn.com/media/2018/03/21/USATODAY/USATODAY/636572386247113311-032118-great-garbage-patch-Online.png
+
 * 
 
 
